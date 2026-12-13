@@ -5,7 +5,7 @@ title: SwipeClean Privacy Policy
 # SwipeClean Privacy Policy
 
 **Effective date:** 27 November 2026
-**Contact:** mindlogicsolutions@gmail.com
+**Contact:** contact@pitechnologies.online
 
 This policy explains how the SwipeClean app ("SwipeClean", "the app") handles information. SwipeClean is a photo and video organiser for Android and iOS.
 
@@ -84,4 +84,4 @@ If this policy changes, the updated version will be published at this address wi
 
 ## Contact
 
-Questions about this policy: **mindlogicsolutions@gmail.com**
+Questions about this policy: **contact@pitechnologies.online**
